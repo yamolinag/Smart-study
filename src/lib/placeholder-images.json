@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "avatar1",
+      "description": "Friendly robot avatar",
+      "imageUrl": "https://picsum.photos/seed/avatar1/200/200",
+      "imageHint": "friendly robot"
+    },
+    {
+      "id": "avatar2",
+      "description": "Curious alien avatar",
+      "imageUrl": "https://picsum.photos/seed/avatar2/200/200",
+      "imageHint": "curious alien"
+    },
+    {
+      "id": "avatar3",
+      "description": "Wise owl avatar",
+      "imageUrl": "https://picsum.photos/seed/avatar3/200/200",
+      "imageHint": "wise owl"
+    },
+    {
+      "id": "avatar4",
+      "description": "Adventurous astronaut avatar",
+      "imageUrl": "https://picsum.photos/seed/avatar4/200/200",
+      "imageHint": "adventurous astronaut"
+    },
+    {
+      "id": "avatar5",
+      "description": "Creative artist avatar",
+      "imageUrl": "https://picsum.photos/seed/avatar5/200/200",
+      "imageHint": "creative artist"
+    },
+    {
+      "id": "avatar6",
+      "description": "Super detective avatar",
+      "imageUrl": "https://picsum.photos/seed/avatar6/200/200",
+      "imageHint": "super detective"
+    }
+  ]
+}

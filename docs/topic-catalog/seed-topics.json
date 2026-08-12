@@ -1,0 +1,452 @@
+[
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Números del 0 al 100",
+    "topic": "Conteo",
+    "description": "El conteo es la habilidad de enumerar objetos o números en orden. Incluye contar de uno en uno, de dos en dos, de cinco en cinco y de diez en diez, así como identificar el número que sigue o precede a otro. Es la base para entender la secuencia numérica y las operaciones básicas.",
+    "keywords": ["contar", "secuencia numérica", "números", "orden", "sucesor", "antecesor"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Números del 0 al 100",
+    "topic": "Comparación",
+    "description": "La comparación de números consiste en determinar cuál número es mayor, menor o igual que otro. Se utilizan los símbolos > (mayor que), < (menor que) e = (igual a). Es fundamental para ordenar cantidades y entender el valor posicional.",
+    "keywords": ["mayor", "menor", "igual", "comparar", "ordenar", "símbolos"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Números del 0 al 100",
+    "topic": "Escritura de números",
+    "description": "La escritura de números implica convertir un número en su forma escrita (por ejemplo, 15 se escribe 'quince') y viceversa. Incluye reconocer los nombres de los números y asociarlos con su representación numérica.",
+    "keywords": ["escribir números", "nombres de números", "lectura", "representación"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Operaciones básicas",
+    "topic": "Sumas",
+    "description": "La suma es la operación que combina dos o más cantidades para obtener un total. Incluye sumar números de una y dos cifras, resolver problemas de la vida cotidiana y entender el concepto de 'juntar' o 'agregar'.",
+    "keywords": ["sumar", "adición", "total", "juntar", "agregar", "más"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Operaciones básicas",
+    "topic": "Restas",
+    "description": "La resta es la operación que quita una cantidad de otra para encontrar la diferencia. Incluye restar números de una y dos cifras, resolver problemas de quitar o comparar, y entender el concepto de 'diferencia'.",
+    "keywords": ["restar", "sustracción", "diferencia", "quitar", "menos"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Operaciones básicas",
+    "topic": "Sumas y restas combinadas",
+    "description": "Las sumas y restas combinadas son problemas que requieren usar ambas operaciones en una misma situación. Desarrollan el razonamiento lógico y la capacidad de resolver problemas de varios pasos.",
+    "keywords": ["combinadas", "problemas", "varios pasos", "razonamiento"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Geometría",
+    "topic": "Figuras geométricas",
+    "description": "Las figuras geométricas son formas que se estudian en geometría: círculo, cuadrado, triángulo, rectángulo, entre otras. Incluye identificar sus características (lados, esquinas) y reconocerlas en el entorno.",
+    "keywords": ["círculo", "cuadrado", "triángulo", "rectángulo", "lados", "formas"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Geometría",
+    "topic": "Identificación de figuras",
+    "description": "La identificación de figuras consiste en reconocer y nombrar correctamente las figuras geométricas básicas, contando sus lados y esquinas. Es la base para el estudio de la geometría.",
+    "keywords": ["identificar", "figuras", "lados", "esquinas", "formas"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Geometría",
+    "topic": "Relación con el entorno",
+    "description": "La relación de las figuras geométricas con el entorno consiste en reconocer formas geométricas en objetos cotidianos: puertas rectangulares, monedas circulares, rebanadas de pizza triangulares, etc.",
+    "keywords": ["entorno", "objetos", "formas", "cotidiano", "reconocer"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Medidas",
+    "topic": "Longitud",
+    "description": "La longitud es la medida de cuán largo es un objeto. Incluye comparar objetos (más largo, más corto), usar unidades como el metro y el centímetro, y entender qué instrumento se usa para medir (regla).",
+    "keywords": ["largo", "corto", "metro", "centímetro", "regla", "medir"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Medidas",
+    "topic": "Peso",
+    "description": "El peso es la medida de cuán pesado es un objeto. Incluye comparar objetos (más pesado, más liviano), usar la balanza como instrumento de medición y entender conceptos de masa.",
+    "keywords": ["pesado", "liviano", "balanza", "peso", "comparar"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Medidas",
+    "topic": "Tiempo",
+    "description": "El tiempo es la medida de la duración de los eventos. Incluye usar el reloj para saber la hora, conocer los días de la semana, los meses del año y las estaciones.",
+    "keywords": ["reloj", "hora", "días", "semana", "meses", "tiempo"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Medidas",
+    "topic": "Instrumentos",
+    "description": "Los instrumentos de medición son herramientas que usamos para medir: la regla para longitud, la balanza para peso, el reloj para tiempo, el termómetro para temperatura. Incluye saber cuál usar en cada caso.",
+    "keywords": ["regla", "balanza", "reloj", "termómetro", "instrumentos"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Secuencias",
+    "topic": "Reconocimiento de patrones",
+    "description": "El reconocimiento de patrones consiste en identificar secuencias repetitivas de números, formas u objetos (por ejemplo: 2, 4, 6, 8... o Sol, Luna, Sol, Luna...). Desarrolla el pensamiento lógico y predictivo.",
+    "keywords": ["patrones", "secuencias", "series", "predecir", "lógica"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Secuencias",
+    "topic": "Patrones de formas",
+    "description": "Los patrones de formas son secuencias visuales que se repiten (triángulo, cuadrado, triángulo, cuadrado...). Ayudan a desarrollar la observación y el razonamiento lógico.",
+    "keywords": ["formas", "patrones visuales", "secuencias", "repetir"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Secuencias",
+    "topic": "Patrones numéricos",
+    "description": "Los patrones numéricos son secuencias de números que siguen una regla (contar de 2 en 2, de 5 en 5, de 10 en 10). Son la base para entender la multiplicación y la división.",
+    "keywords": ["números", "secuencias", "contar a saltos", "regla"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Secuencias",
+    "topic": "Patrones lógicos",
+    "description": "Los patrones lógicos son secuencias que siguen una regla de razonamiento (A, B, A, B...). Desarrollan el pensamiento crítico y la capacidad de deducción.",
+    "keywords": ["lógica", "secuencias", "razonamiento", "deducción"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Agrupación",
+    "topic": "Docenas y decenas",
+    "description": "La agrupación en decenas y docenas consiste en juntar elementos en grupos de 10 (decena) o de 12 (docena). Es fundamental para entender el sistema de numeración decimal y el valor posicional.",
+    "keywords": ["decena", "docena", "agrupar", "unidades", "sistema decimal"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Agrupación",
+    "topic": "Agrupación básica",
+    "description": "La agrupación básica consiste en juntar objetos en conjuntos (pares, grupos de 2, de 5, de 10). Ayuda a contar más rápido y a entender la multiplicación como suma repetida.",
+    "keywords": ["agrupar", "pares", "conjuntos", "contar rápido"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Conteo, agrupación y comparación",
+    "topic": "Conteo a saltos",
+    "description": "El conteo a saltos consiste en contar de manera rápida saltando números (de 2 en 2, de 5 en 5, de 10 en 10). Es una habilidad que facilita el cálculo mental y la comprensión de patrones.",
+    "keywords": ["saltos", "contar", "de 2 en 2", "de 5 en 5", "de 10 en 10"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Conteo, agrupación y comparación",
+    "topic": "Orden",
+    "description": "El orden de números consiste en organizar cantidades de menor a mayor o de mayor a menor. Es una habilidad que combina la comparación y la secuencia numérica.",
+    "keywords": ["ordenar", "menor a mayor", "mayor a menor", "secuencia"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Sumas y restas básicas",
+    "topic": "Sumas",
+    "description": "La suma básica es la operación de juntar cantidades. Incluye sumar números de una y dos cifras, resolver problemas cotidianos y entender el concepto de 'total'.",
+    "keywords": ["sumar", "adición", "total", "juntar", "agregar"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Sumas y restas básicas",
+    "topic": "Restas",
+    "description": "La resta básica es la operación de quitar cantidades. Incluye restar números de una y dos cifras, resolver problemas de quitar y entender el concepto de 'diferencia'.",
+    "keywords": ["restar", "sustracción", "diferencia", "quitar"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Figuras geométricas",
+    "topic": "Identificación de figuras",
+    "description": "La identificación de figuras geométricas consiste en reconocer y nombrar las formas básicas (círculo, cuadrado, triángulo, rectángulo) contando sus lados y esquinas.",
+    "keywords": ["figuras", "identificar", "lados", "esquinas"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Figuras geométricas",
+    "topic": "Relación con el entorno",
+    "description": "Reconocer figuras geométricas en objetos del entorno cotidiano: puertas rectangulares, monedas circulares, rebanadas de pizza triangulares. Conecta la geometría con la vida real.",
+    "keywords": ["entorno", "objetos", "formas", "cotidiano"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Medidas de longitud y peso",
+    "topic": "Peso",
+    "description": "El peso es la medida de cuán pesado es un objeto. Incluye comparar objetos (más pesado, más liviano) y usar la balanza como instrumento.",
+    "keywords": ["pesado", "liviano", "balanza", "peso"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Medidas de longitud y peso",
+    "topic": "Longitud",
+    "description": "La longitud es la medida de cuán largo es un objeto. Incluye comparar objetos (más largo, más corto) y usar la regla como instrumento.",
+    "keywords": ["largo", "corto", "regla", "medir"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Medidas de longitud y peso",
+    "topic": "Instrumentos",
+    "description": "Los instrumentos de medición son herramientas para medir: regla para longitud, balanza para peso, reloj para tiempo. Incluye saber cuál usar en cada caso.",
+    "keywords": ["regla", "balanza", "reloj", "instrumentos"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Reconocimiento de patrones y secuencias",
+    "topic": "Patrones de formas",
+    "description": "Los patrones de formas son secuencias visuales repetitivas (triángulo, cuadrado, triángulo, cuadrado...). Desarrollan la observación y el razonamiento lógico.",
+    "keywords": ["formas", "patrones", "secuencias", "repetir"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Reconocimiento de patrones y secuencias",
+    "topic": "Patrones numéricos",
+    "description": "Los patrones numéricos son secuencias de números que siguen una regla (10, 20, 30...). Son la base para la multiplicación y la división.",
+    "keywords": ["números", "secuencias", "regla", "patrones"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Reconocimiento de patrones y secuencias",
+    "topic": "Patrones lógicos",
+    "description": "Los patrones lógicos son secuencias que siguen una regla de razonamiento (A, B, A, B...). Desarrollan el pensamiento crítico y la deducción.",
+    "keywords": ["lógica", "secuencias", "razonamiento", "deducción"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Matemáticas",
+    "subject": "Conteo, agrupación y comparación",
+    "topic": "Agrupación básica",
+    "description": "La agrupación básica consiste en juntar objetos en conjuntos (pares, grupos de 2, de 5, de 10). Ayuda a contar más rápido y a entender la multiplicación.",
+    "keywords": ["agrupar", "pares", "conjuntos", "contar rápido"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Mi familia y mi comunidad",
+    "topic": "La familia",
+    "description": "La familia es el grupo de personas unidas por lazos de parentesco, afecto o convivencia. Incluye conocer los miembros de la familia (padres, hermanos, abuelos, tíos, primos) y los roles que cada uno cumple.",
+    "keywords": ["familia", "padres", "hermanos", "abuelos", "tíos", "roles"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Mi familia y mi comunidad",
+    "topic": "La comunidad",
+    "description": "La comunidad es un grupo de personas que conviven en un mismo lugar y comparten espacios, costumbres y necesidades. Incluye conocer los lugares del barrio (parque, tienda, iglesia) y las personas que lo habitan.",
+    "keywords": ["comunidad", "barrio", "vecinos", "lugares", "convivencia"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Mi colegio y sus espacios",
+    "topic": "Espacios escolares",
+    "description": "Los espacios escolares son los lugares del colegio: salón de clases, biblioteca, patio, cancha, comedor. Incluye conocer para qué sirve cada espacio y cómo comportarse en ellos.",
+    "keywords": ["colegio", "salón", "biblioteca", "patio", "cancha", "espacios"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Mi colegio y sus espacios",
+    "topic": "Personal del colegio",
+    "description": "El personal del colegio son las personas que trabajan en la institución: profesores, directores, bibliotecarios, personal de limpieza. Incluye conocer sus funciones y roles.",
+    "keywords": ["profesor", "director", "bibliotecario", "personal", "roles"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Normas de convivencia",
+    "topic": "Reglas del salón",
+    "description": "Las reglas del salón son normas que facilitan la convivencia y el aprendizaje: levantar la mano para hablar, respetar turnos, cuidar los materiales. Incluye conocerlas y aplicarlas.",
+    "keywords": ["reglas", "normas", "levantar la mano", "turnos", "convivencia"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Normas de convivencia",
+    "topic": "Respeto",
+    "description": "El respeto es la base de la convivencia: tratar a los demás como queremos ser tratados, escuchar, no agredir, valorar las diferencias. Incluye conocer comportamientos respetuosos.",
+    "keywords": ["respeto", "convivencia", "valores", "escuchar", "no agredir"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Normas de convivencia",
+    "topic": "Compañerismo",
+    "description": "El compañerismo es la relación de apoyo y amistad entre compañeros: compartir, ayudar, ser solidario. Incluye conocer comportamientos de buen compañero.",
+    "keywords": ["compañerismo", "compartir", "ayudar", "solidaridad", "amistad"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Normas de convivencia",
+    "topic": "Modales",
+    "description": "Los modales son comportamientos de cortesía: decir 'por favor', 'gracias', 'permiso'. Incluye conocer las palabras mágicas y usarlas en la vida diaria.",
+    "keywords": ["modales", "por favor", "gracias", "permiso", "cortesía"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Ubicación espacial",
+    "topic": "Cerca y lejos",
+    "description": "La ubicación espacial de cerca y lejos consiste en determinar la distancia relativa entre objetos o lugares. Incluye usar palabras como cerca, lejos, enfrente, detrás, arriba, abajo.",
+    "keywords": ["cerca", "lejos", "ubicación", "espacio", "distancia"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Ubicación espacial",
+    "topic": "Izquierda y derecha",
+    "description": "La ubicación de izquierda y derecha consiste en identificar los lados del cuerpo y del espacio. Es fundamental para orientarse y seguir instrucciones.",
+    "keywords": ["izquierda", "derecha", "orientación", "lados", "espacio"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Símbolos patrios",
+    "topic": "Bandera",
+    "description": "La bandera es un símbolo patrio que representa a un país. La bandera de Colombia tiene tres colores: amarillo, azul y rojo. Incluye conocer sus colores y su significado.",
+    "keywords": ["bandera", "colombia", "amarillo", "azul", "rojo", "símbolos patrios"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Símbolos patrios",
+    "topic": "Animal nacional",
+    "description": "El animal nacional es un símbolo patrio que representa la fauna del país. El cóndor es el ave nacional de Colombia. Incluye conocerlo y su importancia.",
+    "keywords": ["cóndor", "animal nacional", "colombia", "símbolos patrios"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Símbolos patrios",
+    "topic": "Himno",
+    "description": "El himno nacional es la canción solemne que representa a un país. Se canta en actos cívicos y ceremonias. Incluye conocer su importancia y respetarlo.",
+    "keywords": ["himno", "canción", "colombia", "símbolos patrios", "solemne"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Símbolos patrios",
+    "topic": "Flor nacional",
+    "description": "La flor nacional es un símbolo patrio que representa la flora del país. La orquídea es la flor nacional de Colombia. Incluye conocerla y su importancia.",
+    "keywords": ["orquídea", "flor nacional", "colombia", "símbolos patrios"],
+    "difficulty": "medium"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Oficios y profesiones",
+    "topic": "Servicios de emergencia",
+    "description": "Los servicios de emergencia son profesiones que ayudan en situaciones de peligro: bomberos, policías, paramédicos. Incluye conocer sus funciones y cuándo llamarlos.",
+    "keywords": ["bombero", "policía", "emergencia", "ayuda", "profesiones"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Oficios y profesiones",
+    "topic": "Salud",
+    "description": "Las profesiones de salud son las que cuidan el bienestar de las personas: médicos, enfermeras, odontólogos. Incluye conocer sus funciones y cuándo visitarlos.",
+    "keywords": ["médico", "enfermera", "salud", "profesiones", "cuidado"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Oficios y profesiones",
+    "topic": "Alimentación",
+    "description": "Las profesiones de alimentación son las que producen y preparan alimentos: panaderos, cocineros, agricultores. Incluye conocer sus funciones y la importancia de la alimentación.",
+    "keywords": ["panadero", "cocinero", "alimentación", "profesiones", "comida"],
+    "difficulty": "easy"
+  },
+  {
+    "grade": "1",
+    "area": "Ciencias Sociales",
+    "subject": "Oficios y profesiones",
+    "topic": "Servicios",
+    "description": "Los servicios son profesiones que ayudan a la comunidad: mecánicos, electricistas, plomeros. Incluye conocer sus funciones y su importancia en la vida diaria.",
+    "keywords": ["mecánico", "electricista", "servicios", "profesiones", "comunidad"],
+    "difficulty": "medium"
+  }
+]
