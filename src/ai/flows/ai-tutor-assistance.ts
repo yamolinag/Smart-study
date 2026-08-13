@@ -9,7 +9,7 @@
  */
 
 import {ai} from '@/ai/genkit';
-import { getDefaultModel, OPENROUTER_API_KEY, GOOGLE_GENAI_API_KEY, useOpenRouter } from '@/ai/config';
+import { getDefaultModel, hasTextAiConfig } from '@/ai/config';
 import { NEXO_TUTOR_PROMPT_ES } from '@/ai/prompts';
 import {z} from 'genkit';
 
@@ -36,14 +36,10 @@ const nexoAssistanceFlow = ai.defineFlow(
     outputSchema: AITutorAssistanceOutputSchema,
   },
   async (input) => {
-    const hasAiCredentials = useOpenRouter()
-      ? Boolean(OPENROUTER_API_KEY)
-      : Boolean(GOOGLE_GENAI_API_KEY);
-
-    if (!hasAiCredentials) {
-      console.error(`[Nexo] No credentials configured. useOpenRouter=${useOpenRouter()} openrouter=${Boolean(OPENROUTER_API_KEY)} googleai=${Boolean(GOOGLE_GENAI_API_KEY)}`);
+    if (!hasTextAiConfig()) {
+      console.error('[Nexo] Ollama no configurado. Revisa OLLAMA_SERVER_URL en el entorno.');
       return {
-        response: `¡Hola! Soy Nexo y todavía estoy preparado para ayudarte.\n\nNo puedo consultar el proveedor de IA en este momento porque la clave de API no está configurada en el entorno.\n\nPuedes hacerme tu pregunta y te daré una respuesta guiada con lógica de estudio paso a paso: ${input.query}`,
+        response: `¡Hola! Soy Nexo y todavía estoy preparado para ayudarte.\n\nNo puedo consultar la IA local en este momento porque OLLAMA_SERVER_URL no está configurada.\n\nPuedes hacerme tu pregunta y te daré una respuesta guiada con lógica de estudio paso a paso: ${input.query}`,
       };
     }
 

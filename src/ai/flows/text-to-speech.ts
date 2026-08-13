@@ -9,7 +9,7 @@
 
 import {ai} from '@/ai/genkit';
 import { GLOBAL_PROMPT_EN } from '@/ai/prompts';
-import { getDefaultTtsModel, useOpenRouter } from '@/ai/config';
+import { getDefaultTtsModel, hasTtsCredentials } from '@/ai/config';
 import {z} from 'genkit';
 import wav from 'wav';
 
@@ -60,32 +60,25 @@ const textToSpeechFlow = ai.defineFlow(
     outputSchema: TextToSpeechOutputSchema,
   },
   async (query) => {
-    // Google AI requires audio-specific config; OpenRouter does not support it.
-    const config = useOpenRouter()
-      ? undefined
-      : {
-          responseModalities: ['AUDIO'],
-          speechConfig: {
-            voiceConfig: {
-              prebuiltVoiceConfig: { voiceName: 'Algenib' },
-            },
-          },
-        };
+    if (!hasTtsCredentials()) {
+      throw new Error('GOOGLE_GENAI_API_KEY no está configurada para generación de voz.');
+    }
 
     const { media } = await ai.generate({
       model: getDefaultTtsModel(),
-      config,
+      config: {
+        responseModalities: ['AUDIO'],
+        speechConfig: {
+          voiceConfig: {
+            prebuiltVoiceConfig: { voiceName: 'Algenib' },
+          },
+        },
+      },
       system: GLOBAL_PROMPT_EN,
       prompt: query,
     });
     if (!media) {
       throw new Error('no media returned');
-    }
-    // If using OpenRouter, the returned media is already in a fully structured and compatible audio format.
-    if (useOpenRouter()) {
-      return {
-        media: media.url,
-      };
     }
     const audioBuffer = Buffer.from(
       media.url.substring(media.url.indexOf(',') + 1),

@@ -1,41 +1,69 @@
-export const AI_PROVIDER = process.env.AI_PROVIDER?.toLowerCase() ?? 'openrouter';
-
-export const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY ?? process.env.OPENAI_API_KEY ?? '';
-export const OPENROUTER_BASE_URL = process.env.OPENROUTER_BASE_URL ?? 'https://openrouter.ai/api/v1';
+export const OLLAMA_SERVER_URL = process.env.OLLAMA_SERVER_URL ?? 'http://127.0.0.1:11434';
+export const OLLAMA_MODEL = process.env.OLLAMA_MODEL ?? 'llama3.2:1b';
 
 export const GOOGLE_GENAI_API_KEY = process.env.GOOGLE_GENAI_API_KEY ?? process.env.GOOGLE_API_KEY ?? '';
 
 /**
- * Determines the effective provider based on configured env vars.
- * If OPENROUTER_API_KEY exists → OpenRouter.
- * Else if GOOGLE_GENAI_API_KEY exists → Google AI.
- * Otherwise falls back to AI_PROVIDER (default 'openrouter').
+ * Modelo de texto plano: Ollama local (vía ngrok o red local).
  */
-export function getEffectiveProvider(): 'openrouter' | 'googleai' {
-  if (OPENROUTER_API_KEY) return 'openrouter';
-  if (GOOGLE_GENAI_API_KEY) return 'googleai';
-  return AI_PROVIDER === 'googleai' ? 'googleai' : 'openrouter';
+export function getDefaultModel() {
+  const model = process.env.AI_MODEL ?? OLLAMA_MODEL;
+  return model.includes('/') ? model : `ollama/${model}`;
 }
 
 /**
- * Returns the model identifier with the provider prefix that Genkit expects.
- * OpenRouter models use the 'openAI' plugin name (registered in genkit.ts),
- * while Google models use the 'googleai' prefix.
+ * Modelo de voz (TTS): Google Gemini. No cambia con Ollama.
  */
-export function getDefaultModel() {
-  const model = process.env.AI_MODEL ?? 'gpt-4o-mini';
-  return getEffectiveProvider() === 'googleai'
-    ? `googleai/${model}`
-    : `openAI/${model}`;
-}
-
 export function getDefaultTtsModel() {
-  const model = process.env.AI_TTS_MODEL ?? 'gpt-4o-mini-tts';
-  return getEffectiveProvider() === 'googleai'
-    ? `googleai/${model}`
-    : `openAI/${model}`;
+  const model = process.env.AI_TTS_MODEL ?? 'gemini-2.5-flash-preview-tts';
+  return model.includes('/') ? model : `googleai/${model}`;
 }
 
-export function useOpenRouter() {
-  return getEffectiveProvider() === 'openrouter';
+export function hasTextAiConfig() {
+  return Boolean(OLLAMA_SERVER_URL);
+}
+
+export function hasTtsCredentials() {
+  return Boolean(GOOGLE_GENAI_API_KEY);
+}
+
+/**
+ * Convierte errores del proveedor de IA en mensajes claros para el usuario.
+ */
+export function getFriendlyAIError(err: unknown): string {
+  const status = (err as any)?.status;
+  const message = String((err as any)?.message || err || '');
+  const isQuota =
+    status === 429 ||
+    /quota|rate.?limit|429|per.?day|exceeded/gi.test(message);
+
+  if (isQuota) {
+    return (
+      'La cuota gratuita del proveedor de IA se agotó por hoy. ' +
+      'Vuelve a intentarlo más tarde (o configura una clave con plan de pago).'
+    );
+  }
+
+  if (/unauth|invalid.?api.?key|401|403|permission/gi.test(message)) {
+    return (
+      'No se pudo autenticar con el proveedor de IA. Revisa la clave de API ' +
+      'configurada en las variables de entorno.'
+    );
+  }
+
+  if (/model.*not.*found|not.*registered|404/gi.test(message)) {
+    return (
+      'El modelo de IA configurado no está disponible en este momento. ' +
+      'Revisa la variable de entorno AI_MODEL u OLLAMA_MODEL.'
+    );
+  }
+
+  if (/ECONNREFUSED|fetch failed|network|ollama|connect/gi.test(message)) {
+    return (
+      'No se pudo conectar con el servidor Ollama local. Verifica que Ollama esté ' +
+      'en ejecución y que OLLAMA_SERVER_URL apunte a la URL correcta (p. ej. tu túnel ngrok).'
+    );
+  }
+
+  return 'No se pudo contactar al proveedor de IA en este momento. Inténtalo de nuevo en unos segundos.';
 }

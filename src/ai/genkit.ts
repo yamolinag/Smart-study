@@ -1,25 +1,36 @@
 import {genkit} from 'genkit';
 import {googleAI} from '@genkit-ai/googleai';
-import openAI from '@genkit-ai/compat-oai';
+import {ollama} from 'genkitx-ollama';
 import {
-  OPENROUTER_API_KEY,
-  OPENROUTER_BASE_URL,
+  OLLAMA_SERVER_URL,
+  OLLAMA_MODEL,
   GOOGLE_GENAI_API_KEY,
-  getEffectiveProvider,
+  getDefaultTtsModel,
 } from '@/ai/config';
 
 const plugins = [];
 
-if (getEffectiveProvider() === 'openrouter' && OPENROUTER_API_KEY) {
+// Texto plano: Ollama en máquina local (accesible vía ngrok o red local).
+plugins.push(
+  ollama({
+    serverAddress: OLLAMA_SERVER_URL,
+    models: [{name: OLLAMA_MODEL, type: 'chat'}],
+    // ngrok muestra una página de advertencia la primera vez; esta cabecera la omite.
+    requestHeaders: async () => ({
+      'ngrok-skip-browser-warning': 'true',
+    }),
+  }),
+);
+
+// Voz (TTS): Google Gemini — sin cambios respecto a la configuración anterior.
+if (GOOGLE_GENAI_API_KEY) {
+  const ttsModelName = getDefaultTtsModel().split('/').pop();
   plugins.push(
-    openAI({
-      name: 'openAI',
-      apiKey: OPENROUTER_API_KEY,
-      baseURL: OPENROUTER_BASE_URL,
+    googleAI({
+      apiKey: GOOGLE_GENAI_API_KEY,
+      models: ttsModelName ? [ttsModelName] : undefined,
     }),
   );
-} else if (GOOGLE_GENAI_API_KEY) {
-  plugins.push(googleAI({ apiKey: GOOGLE_GENAI_API_KEY }));
 }
 
 export const ai = genkit({
